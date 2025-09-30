@@ -1,17 +1,21 @@
-/* Menu horizontal moderne */
+/* =====================
+   Menu horizontal élégant
+===================== */
+
 nav {
-  background: linear-gradient(90deg, #2c3e50, #4ca1af);
-  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  background: linear-gradient(90deg, #2c3e50, #4ca1af); /* dégradé bleu */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  padding: 15px 0;
 }
 
 nav ul.menu {
-  list-style: none;
-  display: flex;                /* Horizontal */
-  justify-content: center;      /* Centré */
+  list-style: none;          /* supprime les puces */
+  display: flex;             /* horizontal */
+  justify-content: center;   /* centré */
   align-items: center;
-  gap: 25px;
+  gap: 25px;                 /* espace entre les liens */
   margin: 0;
-  padding: 15px 0;
+  padding: 0;
 }
 
 nav ul.menu li {
@@ -21,18 +25,32 @@ nav ul.menu li {
 nav ul.menu li a {
   color: #fff;
   text-decoration: none;
-  padding: 10px 20px;
+  padding: 12px 25px;
   font-size: 16px;
   font-weight: 500;
-  letter-spacing: 0.5px;
   border-radius: 30px;
   transition: all 0.3s ease;
   display: inline-block;
+  background: rgba(255, 255, 255, 0.1); /* léger fond translucide */
 }
 
+/* effet hover */
 nav ul.menu li a:hover {
   background: #fff;
   color: #2c3e50;
-  transform: translateY(-2px);
-  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  transform: translateY(-3px);  /* léger mouvement */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* lien actif (page courante) */
+nav ul.menu li a.active {
+  background: #fff;
+  color: #2c3e50;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+/* petit effet de transition sur le texte */
+nav ul.menu li a span {
+  transition: all 0.3s ease;
 }
