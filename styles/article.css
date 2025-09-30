@@ -1,0 +1,86 @@
+/* Conteneur principal des articles */
+article {
+  max-width: 900px;            /* largeur limitée pour éviter que le texte soit trop long */
+  margin: 40px auto;           /* centré horizontalement + espace vertical */
+  padding: 20px;
+  background: #fff;            /* fond blanc propre */
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1); /* légère ombre pour détacher du fond */
+}
+
+/* Titre principal */
+article h1 {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 30px;
+  color: #2c3e50;
+}
+
+/* Sous-titres */
+article h2 {
+  margin-top: 40px;
+  margin-bottom: 15px;
+  font-size: 1.6rem;
+  color: #34495e;
+  text-align: center;   /* centré pour cohérence avec Contact */
+}
+
+/* Images */
+.article-img {
+  display: block;
+  margin: 25px auto;
+  max-width: 70%;      /* rétrécies par rapport à la largeur totale */
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15); /* effet élégant */
+}
+
+/* Paragraphes */
+article p {
+  text-align: justify;
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 15px 0;
+  color: #333;
+}
+
+/* Liste à puces */
+article ul {
+  max-width: 80%;
+  margin: 20px auto;
+  padding-left: 40px;
+}
+
+article li {
+  font-size: 18px;
+  margin-bottom: 10px;
+  line-height: 1.5;
+  color: #444;
+}
+
+/* Liste des compétences */
+article ul {
+  list-style: none; /* supprime les puces par défaut */
+  padding: 0;
+  margin: 20px auto;
+  max-width: 70%; /* largeur réduite pour un rendu centré */
+  text-align: left; /* texte aligné à gauche, mais bloc centré */
+}
+
+article ul li {
+  font-size: 18px;
+  margin: 12px 0;
+  line-height: 1.6;
+  padding-left: 28px; /* espace pour la puce personnalisée */
+  position: relative;
+}
+
+/* Puces personnalisées */
+article ul li::before {
+  content: "•"; 
+  position: absolute;
+  left: 0;
+  color: #4ca1af; /* bleu turquoise en cohérence avec ton menu */
+  font-size: 22px;
+  line-height: 1.2;
+}
+
